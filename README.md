@@ -37,8 +37,8 @@ README.md      -> this file
 ## Project Stages
 - [x] Stage 0 — Setup (repo, environment)
 - [x] Stage 1 — Problem definition
-- [ ] Stage 2 — Synthetic data generation
-- [ ] Stage 3 — Data cleaning (SQL)
+- [x] Stage 2 — Synthetic data generation
+- [x] Stage 3 — Data cleaning (SQL)
 - [ ] Stage 4 — Exploratory analysis
 - [ ] Stage 5 — Root cause & recommendation
 - [ ] Stage 6 — Dashboard build
